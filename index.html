@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Activa - وجهتك للقوالب والأدوات والمنتجات الرقمية الجاهزة في الإمارات والعالم. قوالب سوشيال ميديا، سير ذاتية، أدلة رقمية، وأصول تصميم بتسليم فوري.">
+<meta name="description" content="Activa - وجهتك للقوالب والأدوات والمنتجات الرقمية الجاهزة. قوالب سوشيال ميديا، سير ذاتية، أدلة رقمية، وأصول تصميم بتسليم فوري.">
 <meta name="theme-color" content="#2563eb">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Activa">
@@ -1472,7 +1472,7 @@ function updateSEO({ title, description, image, url } = {}) {
   const finalTitle = title ? `${title} — ${base}` : base + ' — متجر القوالب والمنتجات الرقمية';
   const finalDesc = description || (currentLang === 'ar'
     ? 'قوالب سوشيال ميديا، سير ذاتية وعروض، قوالب إنتاجية، ملفات للطباعة، حزم أوامر وأصول تصميم بتسليم رقمي.'
-    : 'Social media accounts, gaming subscriptions, and digital activation codes with instant delivery in UAE.');
+    : 'Social media accounts, gaming subscriptions, and digital activation codes.');
   const finalImg = image || 'https://smarttech-store.firebaseapp.com/og-cover.png';
   const finalUrl = url || window.location.href;
 
@@ -2078,7 +2078,6 @@ function generateInvoice(orderData) {
         <div class="inv-num"><div>${isAr?'فاتورة':'INVOICE'}</div><strong>#${escapeHTML(orderId||'—')}</strong><div style="font-size:.75rem;margin-top:.2rem">${dateStr}</div></div>
       </div>
       <div class="inv-meta">
-        <div class="inv-meta-cell"><h4>${isAr?'معلومات المتجر':'Store Info'}</h4><p><strong>Activa</strong></p><p>📧 activa.store.official@gmail.com</p><p>📞 <span class="ltr-phone" dir="ltr">+971 56 343 3056</span></p><p>🇦🇪 ${isAr?'الإمارات العربية المتحدة':'UAE'}</p></div>
         <div class="inv-meta-cell"><h4>${isAr?'معلومات العميل':'Customer Info'}</h4><p><strong>${escapeHTML(customer?.fullName||'—')}</strong></p><p>📧 ${escapeHTML(customer?.email||'—')}</p><p>📞 ${escapeHTML(customer?.phone||'—')}</p></div>
       </div>
       <div style="overflow-x:auto;padding:1.5rem">
@@ -3146,7 +3145,7 @@ function renderTerms() {
       <p>نستخدم بيانات حسابك فقط لإتمام الطلب، التسليم الرقمي، والدعم الفني. لا نبيع أو نشارك بياناتك مع أي طرف ثالث.</p>
 
       <h3><i class="fas fa-balance-scale"></i> 7. النزاعات والقانون المنظم</h3>
-      <p>يُحل أي خلاف ودياً عبر التواصل مع إدارة المتجر أولاً. تخضع جميع المعاملات لقوانين دولة الإمارات العربية المتحدة.</p>
+      <p>يُحل أي خلاف ودياً عبر التواصل مع إدارة المتجر أولاً. تخضع جميع المعاملات للقوانين المعمول بها.</p>
 
       <h3><i class="fas fa-handshake"></i> 8. القبول</h3>
       <p>إتمام أي عملية شراء يعني موافقتك الصريحة على جميع البنود أعلاه.</p>
@@ -3163,7 +3162,7 @@ function renderTerms() {
       <h3>4. License & Usage Rights</h3><p>Your purchase grants a license to customize and use the templates for your personal or business content. <strong>You may not resell, redistribute, or share the raw source files or download links</strong>, nor claim ownership of the original template files. Illegal or harmful use is strictly prohibited.</p>
       <h3>5. Payment</h3><p>Products are delivered only after full payment confirmation through official store channels.</p>
       <h3>6. Privacy</h3><p>Account information is used solely for order fulfillment, digital delivery, and customer support. We never sell or share your data with third parties.</p>
-      <h3>7. Disputes</h3><p>Disputes are resolved amicably first. Transactions are governed by the laws of the United Arab Emirates.</p>
+      <h3>7. Disputes</h3><p>Disputes are resolved amicably first. Transactions are governed by the applicable laws.</p>
       <h3>8. Acceptance</h3><p>Completing any purchase confirms your agreement to these terms.</p>
       <p style="text-align:center;color:var(--clr-text-muted);margin-top:1.5rem;font-size:.85rem">Last updated: 2026 — © Activa Digital Store. All rights reserved.</p>
     </div>
